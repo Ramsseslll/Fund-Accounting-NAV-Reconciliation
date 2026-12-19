@@ -1,0 +1,120 @@
+{
+  "as_of": "2026-11-30",
+  "currency": "PLN",
+  "data_basis": "illustrative inputs",
+  "funds": {
+    "FUND-A": {
+      "portfolio_value_pln": "20600.00",
+      "book_cash_pln": "12500.00",
+      "custody_cash_pln": "12000.00",
+      "cash_difference_pln": "500.00",
+      "receivables_pln": "160",
+      "other_payables_pln": "80",
+      "other_expenses_pln": "95",
+      "management_fee_accrual_pln": "32.63",
+      "nav_pln": "33052.37",
+      "shares": "3200",
+      "nav_per_unit_pln": "10.3289",
+      "illustrative_change_from_prior_nav_pct": "1.76",
+      "exception_count": 3,
+      "review_status": "REVIEW — DO NOT RELEASE",
+      "share_class_allocations": [
+        {
+          "class": "Class A",
+          "units": "2000",
+          "allocated_nav_pln": "20657.73"
+        },
+        {
+          "class": "Class B",
+          "units": "1200",
+          "allocated_nav_pln": "12394.64"
+        }
+      ]
+    },
+    "FUND-B": {
+      "portfolio_value_pln": "15500.00",
+      "book_cash_pln": "13000.00",
+      "custody_cash_pln": "13000.00",
+      "cash_difference_pln": "0.00",
+      "receivables_pln": "100",
+      "other_payables_pln": "40",
+      "other_expenses_pln": "50",
+      "management_fee_accrual_pln": "21.09",
+      "nav_pln": "28488.91",
+      "shares": "2800",
+      "nav_per_unit_pln": "10.1746",
+      "illustrative_change_from_prior_nav_pct": "1.34",
+      "exception_count": 0,
+      "review_status": "CLEAR",
+      "share_class_allocations": [
+        {
+          "class": "Class A",
+          "units": "1800",
+          "allocated_nav_pln": "18314.30"
+        },
+        {
+          "class": "Class B",
+          "units": "1000",
+          "allocated_nav_pln": "10174.61"
+        }
+      ]
+    }
+  },
+  "exceptions": [
+    {
+      "fund": "FUND-A",
+      "type": "CASH",
+      "reference": "A-INC",
+      "difference": "500.00",
+      "status": "OPEN",
+      "explanation": "Book and custodian posting mismatch; check settlement evidence"
+    },
+    {
+      "fund": "FUND-A",
+      "type": "HOLDING",
+      "reference": "EQ-BETA",
+      "difference": "1",
+      "status": "OPEN",
+      "explanation": "Quantity mismatch; check trade/custody records"
+    },
+    {
+      "fund": "FUND-A",
+      "type": "PRICE",
+      "reference": "BD-GAMMA",
+      "difference": "6 calendar days",
+      "status": "OPEN",
+      "explanation": "Price exceeds 3-calendar-day review threshold"
+    }
+  ],
+  "bond": {
+    "type": "fixed-rate bond cash flows",
+    "dated_xirr": 0.12558426,
+    "basis": "365-day dated cash flows (matches Excel XIRR convention)",
+    "review_threshold": 0.1,
+    "above_threshold": true
+  },
+  "private_capital": {
+    "fund_nav_pln": "141000.00",
+    "net_valuation_gain_and_income_pln": "7000.00",
+    "sum_investor_capital_pln": "141000.00",
+    "reconciles": true,
+    "investors": [
+      {
+        "investor": "Investor A",
+        "allocated_gain_pln": "3500.00",
+        "closing_capital_pln": "70500.00"
+      },
+      {
+        "investor": "Investor B",
+        "allocated_gain_pln": "2100.00",
+        "closing_capital_pln": "42300.00"
+      },
+      {
+        "investor": "Investor C",
+        "allocated_gain_pln": "1400.00",
+        "closing_capital_pln": "28200.00"
+      }
+    ],
+    "allocation_method": "pro-rata by ownership weight"
+  }
+}

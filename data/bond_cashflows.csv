@@ -1,0 +1,4 @@
+bond_id,payment_date,cash_flow_pln,description
+BOND-01,2026-01-02,-9800,Purchase amount
+BOND-01,2026-07-02,500,Coupon received
+BOND-01,2027-01-02,10500,Final coupon plus principal

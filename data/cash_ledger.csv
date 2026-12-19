@@ -1,0 +1,6 @@
+fund,transaction_id,date,description,book_amount_pln,custody_amount_pln,expected_settlement_date
+FUND-A,A-OPEN,2026-11-01,Opening cash,13000,13000,2026-11-01
+FUND-A,A-TRADE,2026-11-26,Settled security purchase,-1000,-1000,2026-11-26
+FUND-A,A-INC,2026-11-30,Income awaiting custodian posting,500,0,2026-12-01
+FUND-B,B-OPEN,2026-11-01,Opening cash,15000,15000,2026-11-01
+FUND-B,B-TRADE,2026-11-27,Settled security purchase,-2000,-2000,2026-11-27

@@ -1,0 +1,6 @@
+fund,security_id,security,asset_type,book_quantity,custody_quantity,price_pln,price_date
+FUND-A,EQ-ALFA,Example Alpha,Equity,100,100,48,2026-11-30
+FUND-A,EQ-BETA,Example Beta,Equity,70,69,80,2026-11-30
+FUND-A,BD-GAMMA,Example Gamma,Bond,100,100,102,2026-11-24
+FUND-B,EQ-DELTA,Example Delta,Equity,200,200,30,2026-11-30
+FUND-B,BD-EPS,Example Epsilon,Bond,100,100,95,2026-11-27

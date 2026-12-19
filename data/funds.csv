@@ -1,0 +1,3 @@
+fund,description,shares_outstanding,management_fee_rate_annual,accrual_days,receivables,other_payables,other_expenses,previous_nav_per_unit
+FUND-A,Example Equity and Bond Fund A,3200,0.012,30,160,80,95,10.15
+FUND-B,Example Equity and Bond Fund B,2800,0.009,30,100,40,50,10.04

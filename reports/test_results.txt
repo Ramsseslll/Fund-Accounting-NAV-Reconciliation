@@ -1,0 +1,16 @@
+test_bond_xirr_root_and_sanity (test_controls.FundAccountingTests.test_bond_xirr_root_and_sanity) ... ok
+test_class_allocations_reconcile (test_controls.FundAccountingTests.test_class_allocations_reconcile) ... ok
+test_expected_three_open_exceptions (test_controls.FundAccountingTests.test_expected_three_open_exceptions) ... ok
+test_mismatched_share_class_is_rejected (test_controls.FundAccountingTests.test_mismatched_share_class_is_rejected) ... ok
+test_missing_cashflow_sign_fails (test_controls.FundAccountingTests.test_missing_cashflow_sign_fails) ... ok
+test_nav_and_fee_fund_a (test_controls.FundAccountingTests.test_nav_and_fee_fund_a) ... ok
+test_nav_fund_b (test_controls.FundAccountingTests.test_nav_fund_b) ... ok
+test_private_investor_balances (test_controls.FundAccountingTests.test_private_investor_balances) ... ok
+test_archive_has_all_expected_sheets (test_workbook_structure.WorkbookStructureTests.test_archive_has_all_expected_sheets) ... ok
+test_formula_functions_present (test_workbook_structure.WorkbookStructureTests.test_formula_functions_present) ... ok
+test_no_excel_error_cells (test_workbook_structure.WorkbookStructureTests.test_no_excel_error_cells) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.012s
+
+OK

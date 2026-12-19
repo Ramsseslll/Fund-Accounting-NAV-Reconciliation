@@ -1,0 +1,4 @@
+investor,ownership_weight,opening_capital_pln,capital_calls_pln,distributions_pln
+Investor A,0.50,60000,10000,3000
+Investor B,0.30,36000,6000,1800
+Investor C,0.20,24000,4000,1200
