@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+.pytest_cache/
+*.tmp
+
+# Local GUI and interpreter files
+.env.*
+!.env.example
+
+# Python local cache and security-sensitive settings
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example

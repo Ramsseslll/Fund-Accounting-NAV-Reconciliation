@@ -11,6 +11,6 @@ test_formula_functions_present (test_workbook_structure.WorkbookStructureTests.t
 test_no_excel_error_cells (test_workbook_structure.WorkbookStructureTests.test_no_excel_error_cells) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.012s
+Ran 11 tests in 0.018s
 
 OK

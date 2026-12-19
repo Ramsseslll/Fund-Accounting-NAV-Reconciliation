@@ -1,0 +1,27 @@
+{
+  "title": "Fund Accounting, NAV & Reconciliation",
+  "subtitle": "Fund valuations, cash and holdings reconciliation, fee accruals and reporting controls.",
+  "commands": [
+    [
+      "{python}",
+      "-m",
+      "src.make_report"
+    ]
+  ],
+  "primary": "reports/validation_summary.json",
+  "secondary": "reports/validation_summary.json",
+  "markdown": "reports/month_end_control_pack.md",
+  "images": [
+    "reports/nav_dashboard_overview.png",
+    "reports/nav_preview.png",
+    "reports/reconciliation_preview.png"
+  ],
+  "files": [
+    "reports/validation_summary.json",
+    "reports/month_end_control_pack.md",
+    "workbook/fund_accounting_nav_case.xlsx"
+  ],
+  "timeout": 70,
+  "focus": "NAV calculations, accounting reconciliations, outstanding items and draft fund reporting.",
+  "static_notice": "The Excel workbook and preview graphics are fixed example deliverables; Run analysis regenerates the JSON and markdown review pack, not the Excel formula workbook."
+}

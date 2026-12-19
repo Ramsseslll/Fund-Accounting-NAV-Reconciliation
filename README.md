@@ -1,5 +1,23 @@
 # Fund Accounting, NAV & Reconciliation
 
+## Quick start — GUI and terminal
+
+**Local interactive dashboard** (Python 3.11+ recommended; for an isolated `.venv`, follow [README_GUI.md](README_GUI.md)):
+
+```bash
+python -m pip install -r requirements-gui.txt
+python gui_app.py
+```
+
+The interface opens in your browser at `http://127.0.0.1:7860`. Select **Run analysis**, then inspect tables and reports or download available exports. The terminal-only workflow is preserved:
+
+```bash
+python -m src.controls
+python -m src.make_report
+```
+
+**Important:** Original workbook and presentation deliverables are fixed illustrative scenarios, not live reconciled ledgers. Re-running the Python analysis refreshes the applicable text/CSV/JSON outputs; it does not re-author Excel, PDF, DOCX or PowerPoint. See [GUI instructions](README_GUI.md) and [quality/review notes](docs/release_quality.md) for precise file behaviour.
+
 An Excel-led fund accounting model with Python-based checks for valuation, cash and holdings reconciliation, fee accruals, exception tracking and month-end reporting.
 
 The project brings several routine fund-operations calculations into one connected workflow. It uses two self-contained example funds, with deliberately mismatched records to demonstrate how exceptions are identified and carried through to the reporting pack.
@@ -87,3 +105,14 @@ For a breakdown of the formulas and source references, see [methodology and sour
 - [Microsoft — XLOOKUP](https://support.microsoft.com/en-gb/excel/functions/xlookup-function)
 - [Microsoft — SUMIFS](https://support.microsoft.com/en-gb/excel/functions/sumifs-function)
 - [ILPA — Capital Call & Distribution Template](https://ilpa.org/industry-guidance/templates-standards-model-documents/ilpa-templates-hub/ilpa-capital-call-distribution-template/)
+
+## Interactive dashboard
+
+Run the Python analysis with a local browser interface:
+
+```bash
+python -m pip install -r requirements-gui.txt
+python gui_app.py
+```
+
+Full setup and usage: [README_GUI.md](README_GUI.md).
